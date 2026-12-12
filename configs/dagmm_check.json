@@ -1,0 +1,65 @@
+{
+ "runs": [
+  {
+   "id": "dagmmcheck-fashion-mnist-iid-L1-s42-f1",
+   "block": "dagmmcheck",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L1",
+    "seed": 42,
+    "free_riders": 1
+   }
+  },
+  {
+   "id": "dagmmcheck-fashion-mnist-iid-L2-s42-f1",
+   "block": "dagmmcheck",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L2",
+    "seed": 42,
+    "free_riders": 1
+   }
+  },
+  {
+   "id": "dagmmcheck-fashion-mnist-iid-R1-s42-f1-global",
+   "block": "dagmmcheck",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 42,
+    "free_riders": 1,
+    "magnitude": "global"
+   }
+  },
+  {
+   "id": "dagmmcheck-fashion-mnist-iid-R1-s42-f1",
+   "block": "dagmmcheck",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 42,
+    "free_riders": 1
+   }
+  },
+  {
+   "id": "dagmmcheck-fashion-mnist-iid-R1-s42-f3",
+   "block": "dagmmcheck",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 42,
+    "free_riders": 3
+   }
+  }
+ ]
+}

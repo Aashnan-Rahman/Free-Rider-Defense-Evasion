@@ -1,7 +1,11 @@
+__pycache__/
+.venv/
 node_modules/
-coverage/
+datasets/
+results/
+paper/
+*.pt
 *.log
-*.csv
 report.json
 .env
 .env.*

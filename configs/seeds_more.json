@@ -1,0 +1,1332 @@
+{
+ "runs": [
+  {
+   "id": "seeds-cifar10-iid-honest-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-oracle-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 45,
+    "oracle": true
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-L1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-L2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-L3-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L3",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-R1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-R2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "R2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-N1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "N1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-N3-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "N3",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-LL-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "LL",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-H1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "H1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-H2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "H2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-H3-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "H3",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-S1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "S1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-S2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "S2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-honest-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-oracle-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 45,
+    "oracle": true
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-L1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "L1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-L2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "L2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-L3-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "L3",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-R1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-R2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-N1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "N1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-N3-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "N3",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-LL-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "LL",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-H1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-H2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-H3-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H3",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-S1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "S1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-S2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "S2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-honest-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-oracle-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 46,
+    "oracle": true
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-L1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-L2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-L3-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L3",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-R1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-R2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "R2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-N1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "N1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-N3-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "N3",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-LL-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "LL",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-H1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "H1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-H2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "H2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-H3-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "H3",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-S1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "S1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-iid-S2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "S2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-honest-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-oracle-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 46,
+    "oracle": true
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-L1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "L1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-L2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "L2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-L3-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "L3",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-R1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-R2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-N1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "N1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-N3-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "N3",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-LL-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "LL",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-H1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-H2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-H3-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H3",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-S1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "S1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-cifar10-a0.5-S2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "S2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-honest-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-oracle-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 45,
+    "oracle": true
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-L1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-L2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-L3-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L3",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-R1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-R2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "R2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-N1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "N1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-N3-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "N3",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-LL-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "LL",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-H1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "H1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-H2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "H2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-H3-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "H3",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-S1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "S1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-S2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "S2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-honest-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-oracle-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 45,
+    "oracle": true
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-L1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "L1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-L2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "L2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-L3-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "L3",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-R1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-R2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-N1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "N1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-N3-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "N3",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-LL-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "LL",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-H1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-H2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-H3-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H3",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-S1-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "S1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-S2-s45",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "S2",
+    "seed": 45
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-honest-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-oracle-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 46,
+    "oracle": true
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-L1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-L2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-L3-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "L3",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-R1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-R2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "R2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-N1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "N1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-N3-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "N3",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-LL-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "LL",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-H1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "H1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-H2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "H2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-H3-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "H3",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-S1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "S1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-iid-S2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "S2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-honest-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-oracle-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 46,
+    "oracle": true
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-L1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "L1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-L2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "L2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-L3-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "L3",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-R1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-R2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-N1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "N1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-N3-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "N3",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-LL-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "LL",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-H1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-H2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H2",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-H3-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H3",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-S1-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "S1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "seeds-fashion-mnist-a0.5-S2-s46",
+   "block": "seeds",
+   "args": {
+    "dataset": "fashion-mnist",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "S2",
+    "seed": 46
+   }
+  }
+ ]
+}

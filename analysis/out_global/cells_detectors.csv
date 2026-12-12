@@ -1,0 +1,141 @@
+dataset,split,behavior,detector,seeds,mean_auroc_mean,mean_auroc_sd,tpr_mean,tpr_sd,fpr_mean,fpr_sd,flagged_seeds,separable_seeds,inverted_seeds,undefined_seeds,outcomes,consistent
+cifar10,a0.5,H1,cosine,2,0.9724250000000001,0.005833630944788924,0.19,0.04525483399593904,0.0005,0.0,2,2,0,0,flagged flagged,True
+cifar10,a0.5,H1,multi-krum,2,0.027825000000000003,0.0030405591591021555,0.027000000000000003,0.00282842712474619,0.24325,0.0007071067811865482,0,0,2,0,inverted inverted,True
+cifar10,a0.5,H1,norm,2,0.9914124999999999,0.0020682873349706986,0.9615,0.04737615433949865,0.01075,0.001060660171779821,2,2,0,0,flagged flagged,True
+cifar10,a0.5,H1,std-dagmm,2,0.3708125,0.030458624599610518,0.0505,0.024748737341529166,0.050125,0.006540737725975566,0,0,2,0,inverted inverted,True
+cifar10,a0.5,H1,trimmed-mean,2,0.027725,0.0018031222920256939,0.003,0.004242640687119285,0.0,0.0,0,0,2,0,inverted inverted,True
+cifar10,a0.5,H2,cosine,1,0.14697499999999997,,0.01,,0.00025,,0,0,1,0,inverted,True
+cifar10,a0.5,H2,multi-krum,1,0.000625,,0.0,,0.25,,0,0,1,0,inverted,True
+cifar10,a0.5,H2,norm,1,0.9854999999999998,,0.78,,0.011,,1,1,0,0,flagged,True
+cifar10,a0.5,H2,std-dagmm,1,0.185875,,0.0,,0.064,,0,0,1,0,inverted,True
+cifar10,a0.5,H2,trimmed-mean,1,0.0,,0.0,,0.0,,0,0,1,0,inverted,True
+cifar10,a0.5,H3,cosine,1,0.01,,0.013605442176870748,,0.0032825322391559202,,0,0,1,0,inverted,True
+cifar10,a0.5,H3,multi-krum,1,0.0,,0.0,,0.23446658851113716,,0,0,1,0,inverted,True
+cifar10,a0.5,H3,norm,1,0.9856894081562446,,0.8938775510204081,,0.014302461899179367,,1,1,0,0,flagged,True
+cifar10,a0.5,H3,std-dagmm,1,0.15033160038286922,,0.0,,0.05158264947245018,,0,0,1,0,inverted,True
+cifar10,a0.5,H3,trimmed-mean,1,0.0,,0.0,,0.0,,0,0,1,0,inverted,True
+cifar10,a0.5,LL,cosine,1,0.6833,,0.01,,0.00425,,0,1,0,0,separable-unflagged,True
+cifar10,a0.5,LL,multi-krum,1,0.0007500000000000001,,0.0,,0.25,,0,0,1,0,inverted,True
+cifar10,a0.5,LL,norm,1,0.9849999999999999,,0.79,,0.01075,,1,1,0,0,flagged,True
+cifar10,a0.5,LL,std-dagmm,1,0.16175,,0.0,,0.0605,,0,0,1,0,inverted,True
+cifar10,a0.5,LL,trimmed-mean,1,0.0,,0.0,,0.0,,0,0,1,0,inverted,True
+cifar10,a0.5,N1,cosine,1,0.8856,,0.01,,0.007,,0,1,0,0,separable-unflagged,True
+cifar10,a0.5,N1,multi-krum,1,0.0007500000000000001,,0.0,,0.25,,0,0,1,0,inverted,True
+cifar10,a0.5,N1,norm,1,0.9857499999999999,,0.8,,0.00975,,1,1,0,0,flagged,True
+cifar10,a0.5,N1,std-dagmm,1,0.0827,,0.0,,0.04075,,0,0,1,0,inverted,True
+cifar10,a0.5,N1,trimmed-mean,1,0.05365,,0.0,,0.00125,,0,0,1,0,inverted,True
+cifar10,a0.5,N3,cosine,1,0.8780249999999999,,0.01,,0.0065,,0,1,0,0,separable-unflagged,True
+cifar10,a0.5,N3,multi-krum,1,0.0007500000000000001,,0.0,,0.25,,0,0,1,0,inverted,True
+cifar10,a0.5,N3,norm,1,0.9854999999999998,,0.79,,0.01075,,1,1,0,0,flagged,True
+cifar10,a0.5,N3,std-dagmm,1,0.13925,,0.0,,0.0715,,0,0,1,0,inverted,True
+cifar10,a0.5,N3,trimmed-mean,1,0.026149999999999996,,0.0,,0.001,,0,0,1,0,inverted,True
+cifar10,a0.5,R1,cosine,1,0.01,,0.01,,0.00125,,0,0,1,0,inverted,True
+cifar10,a0.5,R1,multi-krum,1,0.0,,0.0,,0.25,,0,0,1,0,inverted,True
+cifar10,a0.5,R1,norm,1,0.985,,0.8,,0.011,,1,1,0,0,flagged,True
+cifar10,a0.5,R1,std-dagmm,1,0.098775,,0.0,,0.04175,,0,0,1,0,inverted,True
+cifar10,a0.5,R1,trimmed-mean,1,0.0,,0.0,,0.0,,0,0,1,0,inverted,True
+cifar10,iid,H1,cosine,1,0.999875,,0.981,,0.00075,,1,1,0,0,flagged,True
+cifar10,iid,H1,multi-krum,1,0.017650000000000002,,0.015,,0.24625,,0,0,1,0,inverted,True
+cifar10,iid,H1,norm,1,0.9999750000000001,,1.0,,0.00675,,1,1,0,0,flagged,True
+cifar10,iid,H1,std-dagmm,1,0.33402499999999996,,0.03,,0.04675,,0,0,1,0,inverted,True
+cifar10,iid,H1,trimmed-mean,1,0.01825,,0.015,,0.00025,,0,0,1,0,inverted,True
+cifar10,iid,H2,cosine,1,0.22627499999999998,,0.138,,0.00125,,1,0,1,0,flagged,True
+cifar10,iid,H2,multi-krum,1,0.023,,0.007,,0.24825,,0,0,1,0,inverted,True
+cifar10,iid,H2,norm,1,1.0,,1.0,,0.00825,,1,1,0,0,flagged,True
+cifar10,iid,H2,std-dagmm,1,0.6374500000000001,,0.275,,0.05575,,1,1,0,0,flagged,True
+cifar10,iid,H2,trimmed-mean,1,0.0,,0.0,,0.0005,,0,0,1,0,inverted,True
+cifar10,iid,H3,cosine,1,0.01,,0.013605442176870748,,0.0021101992966002345,,0,0,1,0,inverted,True
+cifar10,iid,H3,multi-krum,1,0.0072499999999999995,,0.0,,0.23446658851113716,,0,0,1,0,inverted,True
+cifar10,iid,H3,norm,1,0.9997619047619049,,1.0,,0.01406799531066823,,1,1,0,0,flagged,True
+cifar10,iid,H3,std-dagmm,1,0.6218791649660715,,0.1673469387755102,,0.08792497069167643,,1,1,0,0,flagged,True
+cifar10,iid,H3,trimmed-mean,1,0.0,,0.0,,0.0021101992966002345,,0,0,1,0,inverted,True
+cifar10,iid,LL,cosine,1,0.7240750000000001,,0.397,,0.001,,1,1,0,0,flagged,True
+cifar10,iid,LL,multi-krum,1,0.025525000000000003,,0.011,,0.24725,,0,0,1,0,inverted,True
+cifar10,iid,LL,norm,1,1.0,,1.0,,0.008,,1,1,0,0,flagged,True
+cifar10,iid,LL,std-dagmm,1,0.3445499999999999,,0.003,,0.07275,,0,0,1,0,inverted,True
+cifar10,iid,LL,trimmed-mean,1,0.0,,0.0,,0.001,,0,0,1,0,inverted,True
+cifar10,iid,N1,cosine,1,0.9391750000000001,,0.392,,0.001,,1,1,0,0,flagged,True
+cifar10,iid,N1,multi-krum,1,0.02625,,0.011,,0.24725,,0,0,1,0,inverted,True
+cifar10,iid,N1,norm,1,1.0,,1.0,,0.008,,1,1,0,0,flagged,True
+cifar10,iid,N1,std-dagmm,1,0.559975,,0.081,,0.06675,,0,0,0,0,evaded,True
+cifar10,iid,N1,trimmed-mean,1,0.060274999999999995,,0.04,,0.001,,0,0,1,0,inverted,True
+cifar10,iid,N3,cosine,1,0.9398750000000001,,0.426,,0.001,,1,1,0,0,flagged,True
+cifar10,iid,N3,multi-krum,1,0.026175,,0.011,,0.24725,,0,0,1,0,inverted,True
+cifar10,iid,N3,norm,1,1.0,,1.0,,0.0075,,1,1,0,0,flagged,True
+cifar10,iid,N3,std-dagmm,1,0.5075500000000001,,0.002,,0.04325,,0,0,0,0,evaded,True
+cifar10,iid,N3,trimmed-mean,1,0.038325,,0.02,,0.00125,,0,0,1,0,inverted,True
+cifar10,iid,R1,cosine,1,0.01,,0.01,,0.0015,,0,0,1,0,inverted,True
+cifar10,iid,R1,multi-krum,1,0.0075,,0.0,,0.25,,0,0,1,0,inverted,True
+cifar10,iid,R1,norm,1,0.9997499999999999,,1.0,,0.00725,,1,1,0,0,flagged,True
+cifar10,iid,R1,std-dagmm,1,0.5141,,0.121,,0.078,,0,0,0,0,evaded,True
+cifar10,iid,R1,trimmed-mean,1,0.0,,0.0,,0.0005,,0,0,1,0,inverted,True
+fashion-mnist,a0.5,H1,cosine,2,0.624425,0.15736661415306616,0.009,0.0028284271247461896,0.004875,0.003358757210636101,0,1,0,0,separable-unflagged evaded,False
+fashion-mnist,a0.5,H1,multi-krum,2,0.010975,0.0007778174593052025,0.01,0.0,0.2475,0.0,0,0,2,0,inverted inverted,True
+fashion-mnist,a0.5,H1,norm,2,0.987075,0.011136931803688075,0.714,0.056568542494923775,0.013125,0.013258252147247766,2,2,0,0,flagged flagged,True
+fashion-mnist,a0.5,H1,std-dagmm,2,0.3115875,0.14447959306594135,0.014499999999999999,0.010606601717798212,0.034375,0.0114904851942814,0,0,1,0,evaded inverted,False
+fashion-mnist,a0.5,H1,trimmed-mean,2,0.019712499999999997,0.002386485386504595,0.004,0.00565685424949238,0.000125,0.00017677669529663688,0,0,2,0,inverted inverted,True
+fashion-mnist,a0.5,H2,cosine,2,0.2915375,0.07514777317060041,0.0155,0.0049497474683058325,0.001,0.00035355339059327376,0,0,2,0,inverted inverted,True
+fashion-mnist,a0.5,H2,multi-krum,2,0.024612500000000002,0.00047729707730091855,0.005,0.007071067811865475,0.24875,0.0017677669529663704,0,0,2,0,inverted inverted,True
+fashion-mnist,a0.5,H2,norm,2,0.952875,0.03164302845809805,0.22999999999999998,0.09899494936611665,0.015,0.01590990257669732,2,2,0,0,flagged flagged,True
+fashion-mnist,a0.5,H2,std-dagmm,2,0.292875,0.023051681066681463,0.0,0.0,0.049,0.013435028842544406,0,0,2,0,inverted inverted,True
+fashion-mnist,a0.5,H2,trimmed-mean,2,0.0252625,0.0027400387770978715,0.0,0.0,0.000875,0.0008838834764831844,0,0,2,0,inverted inverted,True
+fashion-mnist,a0.5,H3,cosine,1,0.01,,0.013605442176870748,,0.00023446658851113716,,0,0,1,0,inverted,True
+fashion-mnist,a0.5,H3,multi-krum,1,0.00025,,0.0,,0.23446658851113716,,0,0,1,0,inverted,True
+fashion-mnist,a0.5,H3,norm,1,0.9624514880487531,,0.5714285714285714,,0.010082063305978897,,1,1,0,0,flagged,True
+fashion-mnist,a0.5,H3,std-dagmm,1,0.43167643062931327,,0.005442176870748299,,0.038686987104337635,,0,0,0,0,evaded,True
+fashion-mnist,a0.5,H3,trimmed-mean,1,0.012148255813953488,,0.0,,0.0,,0,0,1,0,inverted,True
+fashion-mnist,a0.5,LL,cosine,1,0.82805,,0.02,,0.0005,,0,1,0,0,separable-unflagged,True
+fashion-mnist,a0.5,LL,multi-krum,1,0.03025,,0.014,,0.2465,,0,0,1,0,inverted,True
+fashion-mnist,a0.5,LL,norm,1,0.9790000000000001,,0.31,,0.00425,,1,1,0,0,flagged,True
+fashion-mnist,a0.5,LL,std-dagmm,1,0.28257499999999997,,0.0,,0.042,,0,0,1,0,inverted,True
+fashion-mnist,a0.5,LL,trimmed-mean,1,0.0576,,0.0,,0.0,,0,0,1,0,inverted,True
+fashion-mnist,a0.5,N1,cosine,1,0.8662749999999998,,0.02,,0.0005,,0,1,0,0,separable-unflagged,True
+fashion-mnist,a0.5,N1,multi-krum,1,0.030225,,0.014,,0.2465,,0,0,1,0,inverted,True
+fashion-mnist,a0.5,N1,norm,1,0.9789999999999999,,0.3,,0.004,,1,1,0,0,flagged,True
+fashion-mnist,a0.5,N1,std-dagmm,1,0.18417499999999998,,0.001,,0.0565,,0,0,1,0,inverted,True
+fashion-mnist,a0.5,N1,trimmed-mean,1,0.2213,,0.0,,0.00125,,0,0,1,0,inverted,True
+fashion-mnist,a0.5,N3,cosine,1,0.862175,,0.02,,0.00025,,0,1,0,0,separable-unflagged,True
+fashion-mnist,a0.5,N3,multi-krum,1,0.030250000000000003,,0.014,,0.2465,,0,0,1,0,inverted,True
+fashion-mnist,a0.5,N3,norm,1,0.9789999999999999,,0.31,,0.00425,,1,1,0,0,flagged,True
+fashion-mnist,a0.5,N3,std-dagmm,1,0.25897500000000007,,0.0,,0.045,,0,0,1,0,inverted,True
+fashion-mnist,a0.5,N3,trimmed-mean,1,0.18912500000000002,,0.0,,0.0015,,0,0,1,0,inverted,True
+fashion-mnist,a0.5,R1,cosine,2,0.01,0.0,0.01,0.0,0.0,0.0,0,0,2,0,inverted inverted,True
+fashion-mnist,a0.5,R1,multi-krum,2,0.00025,0.0,0.0,0.0,0.25,0.0,0,0,2,0,inverted inverted,True
+fashion-mnist,a0.5,R1,norm,2,0.9392249999999999,0.025950818869546418,0.2355,0.12091525958289964,0.01525,0.016617009357883867,2,2,0,0,flagged flagged,True
+fashion-mnist,a0.5,R1,std-dagmm,2,0.18074375000000004,0.1761314603588042,0.0,0.0,0.0505,0.0134350288425444,0,0,2,0,inverted inverted,True
+fashion-mnist,a0.5,R1,trimmed-mean,2,0.0078375,0.0021743533521486327,0.0,0.0,0.0,0.0,0,0,2,0,inverted inverted,True
+fashion-mnist,iid,H1,cosine,1,0.999375,,0.465,,0.00025,,1,1,0,0,flagged,True
+fashion-mnist,iid,H1,multi-krum,1,0.05175,,0.041,,0.23975,,0,0,1,0,inverted,True
+fashion-mnist,iid,H1,norm,1,1.0,,1.0,,0.00675,,1,1,0,0,flagged,True
+fashion-mnist,iid,H1,std-dagmm,1,0.41265,,0.074,,0.03275,,0,0,0,0,evaded,True
+fashion-mnist,iid,H1,trimmed-mean,1,0.061750000000000006,,0.03,,0.0005,,0,0,1,0,inverted,True
+fashion-mnist,iid,H2,cosine,1,0.7680499999999999,,0.233,,0.0015,,1,1,0,0,flagged,True
+fashion-mnist,iid,H2,multi-krum,1,0.09510000000000002,,0.075,,0.23125,,0,0,1,0,inverted,True
+fashion-mnist,iid,H2,norm,1,0.9957499999999999,,0.97,,0.00775,,1,1,0,0,flagged,True
+fashion-mnist,iid,H2,std-dagmm,1,0.171075,,0.005,,0.04375,,0,0,1,0,inverted,True
+fashion-mnist,iid,H2,trimmed-mean,1,0.100425,,0.05,,0.00025,,0,0,1,0,inverted,True
+fashion-mnist,iid,H3,cosine,1,0.02738095238095238,,0.013605442176870748,,0.001406799531066823,,0,0,1,0,inverted,True
+fashion-mnist,iid,H3,multi-krum,1,0.03,,0.03537414965986395,,0.2283704572098476,,0,0,1,0,inverted,True
+fashion-mnist,iid,H3,norm,1,0.9884203983764392,,0.927891156462585,,0.012192262602579133,,1,1,0,0,flagged,True
+fashion-mnist,iid,H3,std-dagmm,1,0.4512854353262831,,0.010884353741496598,,0.042672919109026965,,0,0,0,0,evaded,True
+fashion-mnist,iid,H3,trimmed-mean,1,0.042651515151515156,,0.03537414965986395,,0.0011723329425556857,,0,0,1,0,inverted,True
+fashion-mnist,iid,LL,cosine,1,0.9992500000000001,,0.607,,0.00025,,1,1,0,0,flagged,True
+fashion-mnist,iid,LL,multi-krum,1,0.1079,,0.088,,0.228,,0,0,1,0,inverted,True
+fashion-mnist,iid,LL,norm,1,0.9925,,0.98,,0.007,,1,1,0,0,flagged,True
+fashion-mnist,iid,LL,std-dagmm,1,0.082725,,0.002,,0.032,,0,0,1,0,inverted,True
+fashion-mnist,iid,LL,trimmed-mean,1,0.15287499999999998,,0.06,,0.00075,,1,0,1,0,flagged,True
+fashion-mnist,iid,N1,cosine,1,0.999675,,0.6,,0.00025,,1,1,0,0,flagged,True
+fashion-mnist,iid,N1,multi-krum,1,0.10779999999999999,,0.088,,0.228,,0,0,1,0,inverted,True
+fashion-mnist,iid,N1,norm,1,0.9925,,0.98,,0.00675,,1,1,0,0,flagged,True
+fashion-mnist,iid,N1,std-dagmm,1,0.07895,,0.001,,0.03675,,0,0,1,0,inverted,True
+fashion-mnist,iid,N1,trimmed-mean,1,0.35975,,0.164,,0.00275,,1,0,1,0,flagged,True
+fashion-mnist,iid,N3,cosine,1,0.999375,,0.598,,0.00025,,1,1,0,0,flagged,True
+fashion-mnist,iid,N3,multi-krum,1,0.10782499999999999,,0.088,,0.228,,0,0,1,0,inverted,True
+fashion-mnist,iid,N3,norm,1,0.9925,,0.98,,0.0065,,1,1,0,0,flagged,True
+fashion-mnist,iid,N3,std-dagmm,1,0.04825,,0.003,,0.02325,,0,0,1,0,inverted,True
+fashion-mnist,iid,N3,trimmed-mean,1,0.328325,,0.14,,0.00125,,1,0,1,0,flagged,True
+fashion-mnist,iid,R1,cosine,1,0.027750000000000004,,0.01,,0.00025,,0,0,1,0,inverted,True
+fashion-mnist,iid,R1,multi-krum,1,0.03,,0.03,,0.2425,,0,0,1,0,inverted,True
+fashion-mnist,iid,R1,norm,1,0.98765,,0.92,,0.00625,,1,1,0,0,flagged,True
+fashion-mnist,iid,R1,std-dagmm,1,0.38765000000000005,,0.0,,0.05,,0,0,1,0,inverted,True
+fashion-mnist,iid,R1,trimmed-mean,1,0.043525,,0.03,,0.00125,,0,0,1,0,inverted,True

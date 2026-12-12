@@ -1,0 +1,308 @@
+== Collapsed runs: main-cifar10-a0.5-H1-s42, repeat-cifar10-a0.5-R1-s43, seeds-cifar10-a0.5-H3-s44, stability-cifar10-a0.5-R1-s42-r200, stability-cifar10-a0.5-R1-s45
+
+== Main grid: outcome per detector (majority over seeds, agreeing/defined), honest sizing
+dataset split behavior | norm | cosine | multi-krum | trimmed-mean | std-dagmm
+cifar10 a0.5 H1 | I 2/2 | F 2/2 | I 2/2 | I 2/2 | M 1/2
+cifar10 a0.5 H2 | I 3/3 | I 3/3 | I 2/3 | I 3/3 | I 3/3
+cifar10 a0.5 H3 | F 2/2 | I 2/2 | F 2/2 | M 1/2 | I 2/2
+cifar10 a0.5 L1 | F 3/3 | F 2/3 | I 3/3 | I 3/3 | I 3/3
+cifar10 a0.5 L2 | F 3/3 | S 3/3 | I 3/3 | I 3/3 | I 3/3
+cifar10 a0.5 L3 | F 3/3 | I 3/3 | I 3/3 | I 3/3 | I 3/3
+cifar10 a0.5 LL | I 3/3 | E 3/3 | E 3/3 | I 3/3 | I 3/3
+cifar10 a0.5 N1 | I 3/3 | S 3/3 | E 3/3 | S 3/3 | I 3/3
+cifar10 a0.5 N3 | I 3/3 | S 3/3 | E 3/3 | S 3/3 | I 3/3
+cifar10 a0.5 R1 | I 2/2 | I 2/2 | I 2/2 | I 2/2 | I 2/2
+cifar10 a0.5 R2 | F 3/3 | I 3/3 | I 3/3 | I 3/3 | I 3/3
+cifar10 a0.5 S1 | F 3/3 | S 3/3 | I 3/3 | I 3/3 | E 2/3
+cifar10 a0.5 S2 | E 3/3 | I 3/3 | I 2/3 | E 2/3 | I 3/3
+cifar10 iid H1 | I 3/3 | F 3/3 | I 3/3 | I 3/3 | E 3/3
+cifar10 iid H2 | I 3/3 | F 3/3 | I 3/3 | I 3/3 | I 3/3
+cifar10 iid H3 | F 3/3 | I 3/3 | F 3/3 | F 3/3 | E 2/3
+cifar10 iid L1 | F 3/3 | F 3/3 | I 3/3 | I 3/3 | M 1/3
+cifar10 iid L2 | F 3/3 | F 3/3 | I 3/3 | F 3/3 | E 2/3
+cifar10 iid L3 | F 3/3 | I 3/3 | I 3/3 | I 3/3 | F 2/3
+cifar10 iid LL | I 3/3 | F 3/3 | E 3/3 | I 3/3 | I 3/3
+cifar10 iid N1 | I 3/3 | F 3/3 | E 3/3 | F 3/3 | I 3/3
+cifar10 iid N3 | I 3/3 | F 3/3 | E 3/3 | F 3/3 | I 3/3
+cifar10 iid R1 | I 3/3 | I 3/3 | I 3/3 | I 3/3 | E 2/3
+cifar10 iid R2 | F 3/3 | I 3/3 | I 3/3 | I 3/3 | F 2/3
+cifar10 iid S1 | F 3/3 | F 3/3 | I 3/3 | I 3/3 | F 3/3
+cifar10 iid S2 | E 3/3 | I 3/3 | I 3/3 | E 2/3 | I 2/3
+fashion-mnist a0.5 H1 | I 3/3 | F 3/3 | E 2/3 | I 3/3 | I 3/3
+fashion-mnist a0.5 H2 | I 3/3 | I 3/3 | E 3/3 | I 3/3 | I 3/3
+fashion-mnist a0.5 H3 | F 2/3 | I 3/3 | I 3/3 | F 2/3 | I 3/3
+fashion-mnist a0.5 L1 | F 3/3 | S 3/3 | I 3/3 | I 3/3 | I 3/3
+fashion-mnist a0.5 L2 | F 3/3 | S 3/3 | F 3/3 | F 3/3 | M 1/3
+fashion-mnist a0.5 L3 | F 3/3 | I 3/3 | I 3/3 | I 3/3 | I 3/3
+fashion-mnist a0.5 LL | I 3/3 | S 3/3 | S 3/3 | I 3/3 | I 3/3
+fashion-mnist a0.5 N1 | I 3/3 | S 3/3 | S 3/3 | S 3/3 | I 3/3
+fashion-mnist a0.5 N3 | I 3/3 | S 3/3 | S 3/3 | S 3/3 | I 3/3
+fashion-mnist a0.5 R1 | I 3/3 | I 3/3 | I 3/3 | E 2/3 | I 3/3
+fashion-mnist a0.5 R2 | F 3/3 | I 3/3 | I 3/3 | I 3/3 | I 3/3
+fashion-mnist a0.5 S1 | S 3/3 | S 3/3 | I 3/3 | I 3/3 | I 2/3
+fashion-mnist a0.5 S2 | E 3/3 | I 3/3 | E 3/3 | S 3/3 | I 3/3
+fashion-mnist iid H1 | I 3/3 | F 3/3 | E 3/3 | F 2/3 | I 3/3
+fashion-mnist iid H2 | I 3/3 | F 3/3 | E 2/3 | I 2/3 | I 2/3
+fashion-mnist iid H3 | F 3/3 | I 3/3 | I 3/3 | F 3/3 | M 1/3
+fashion-mnist iid L1 | F 3/3 | F 3/3 | I 3/3 | I 3/3 | I 3/3
+fashion-mnist iid L2 | F 3/3 | F 3/3 | F 3/3 | F 3/3 | F 3/3
+fashion-mnist iid L3 | F 3/3 | I 3/3 | I 3/3 | I 3/3 | I 3/3
+fashion-mnist iid LL | I 3/3 | F 3/3 | F 3/3 | F 3/3 | I 3/3
+fashion-mnist iid N1 | I 3/3 | F 3/3 | F 3/3 | F 3/3 | I 3/3
+fashion-mnist iid N3 | I 3/3 | F 3/3 | F 3/3 | F 3/3 | I 3/3
+fashion-mnist iid R1 | I 3/3 | I 3/3 | I 3/3 | I 3/3 | I 3/3
+fashion-mnist iid R2 | F 3/3 | I 3/3 | I 3/3 | I 3/3 | I 3/3
+fashion-mnist iid S1 | F 3/3 | F 3/3 | I 3/3 | I 3/3 | S 2/3
+fashion-mnist iid S2 | E 3/3 | I 3/3 | I 3/3 | F 2/3 | I 3/3
+pairs by combined outcome (ties = mixed): {'inverted': 145, 'flagged': 66, 'mixed': 5, 'separable-unflagged': 20, 'evaded': 24} of 260
+all seeds agree: 232 of 260
+  cells with 3 valid seeds: all agree in 219 of 245
+  cells with 2 valid seeds: all agree in 13 of 15
+by detector: {'norm': {'inverted': 24, 'flagged': 23, 'evaded': 4, 'separable-unflagged': 1}, 'cosine': {'flagged': 19, 'inverted': 22, 'separable-unflagged': 10, 'evaded': 1}, 'multi-krum': {'inverted': 31, 'flagged': 7, 'evaded': 11, 'separable-unflagged': 3}, 'trimmed-mean': {'inverted': 30, 'mixed': 1, 'separable-unflagged': 5, 'evaded': 3, 'flagged': 13}, 'std-dagmm': {'mixed': 4, 'inverted': 38, 'evaded': 5, 'flagged': 4, 'separable-unflagged': 1}}
+by split: {'non-iid': {'inverted': 78, 'flagged': 18, 'mixed': 3, 'separable-unflagged': 19, 'evaded': 12}, 'iid': {'inverted': 67, 'flagged': 48, 'evaded': 12, 'mixed': 2, 'separable-unflagged': 1}}
+
+== Sensitivity of the outcome classes to the AUROC bound b and the TPR margin m
+b=0.55 m=0.02: {'flagged': 83, 'separable-unflagged': 16, 'inverted': 146, 'evaded': 9, 'mixed': 6} of 260
+b=0.55 m=0.05: {'flagged': 66, 'separable-unflagged': 24, 'inverted': 150, 'evaded': 12, 'mixed': 8} of 260
+b=0.55 m=0.1: {'flagged': 58, 'separable-unflagged': 30, 'inverted': 153, 'evaded': 13, 'mixed': 6} of 260
+b=0.6 m=0.02: {'flagged': 83, 'separable-unflagged': 13, 'inverted': 141, 'evaded': 21, 'mixed': 2} of 260
+b=0.6 m=0.05: {'flagged': 66, 'separable-unflagged': 20, 'inverted': 145, 'evaded': 24, 'mixed': 5} of 260
+b=0.6 m=0.1: {'flagged': 58, 'separable-unflagged': 23, 'inverted': 148, 'evaded': 26, 'mixed': 5} of 260
+b=0.65 m=0.02: {'flagged': 83, 'separable-unflagged': 10, 'inverted': 137, 'evaded': 30, 'mixed': 0} of 260
+b=0.65 m=0.05: {'flagged': 66, 'separable-unflagged': 16, 'inverted': 141, 'evaded': 34, 'mixed': 3} of 260
+b=0.65 m=0.1: {'flagged': 58, 'separable-unflagged': 19, 'inverted': 144, 'evaded': 39, 'mixed': 0} of 260
+b=0.7 m=0.02: {'flagged': 83, 'separable-unflagged': 9, 'inverted': 132, 'evaded': 35, 'mixed': 1} of 260
+b=0.7 m=0.05: {'flagged': 66, 'separable-unflagged': 14, 'inverted': 136, 'evaded': 40, 'mixed': 4} of 260
+b=0.7 m=0.1: {'flagged': 58, 'separable-unflagged': 16, 'inverted': 138, 'evaded': 47, 'mixed': 1} of 260
+
+== Confirmed free riders over all seeds (confirmed/riders)
+cifar10 a0.5 H1 | 0/30 | 30/30 | 0/30 | 0/30 | 0/30 | any: True
+cifar10 a0.5 H2 | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+cifar10 a0.5 H3 | 4/30 | 0/30 | 4/30 | 11/30 | 0/30 | any: True
+cifar10 a0.5 L1 | 30/30 | 30/30 | 0/30 | 0/30 | 0/30 | any: True
+cifar10 a0.5 L2 | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+cifar10 a0.5 L3 | 30/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: True
+cifar10 a0.5 LL | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+cifar10 a0.5 N1 | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+cifar10 a0.5 N3 | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+cifar10 a0.5 R1 | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+cifar10 a0.5 R2 | 30/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: True
+cifar10 a0.5 S1 | 12/30 | 4/30 | 0/30 | 0/30 | 2/30 | any: True
+cifar10 a0.5 S2 | 0/30 | 0/30 | 0/30 | 1/30 | 0/30 | any: True
+cifar10 iid H1 | 0/30 | 30/30 | 0/30 | 0/30 | 0/30 | any: True
+cifar10 iid H2 | 0/30 | 30/30 | 0/30 | 0/30 | 0/30 | any: True
+cifar10 iid H3 | 30/30 | 0/30 | 27/30 | 30/30 | 0/30 | any: True
+cifar10 iid L1 | 30/30 | 30/30 | 0/30 | 0/30 | 0/30 | any: True
+cifar10 iid L2 | 30/30 | 30/30 | 0/30 | 30/30 | 0/30 | any: True
+cifar10 iid L3 | 30/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: True
+cifar10 iid LL | 0/30 | 30/30 | 0/30 | 0/30 | 0/30 | any: True
+cifar10 iid N1 | 0/30 | 30/30 | 0/30 | 30/30 | 0/30 | any: True
+cifar10 iid N3 | 0/30 | 30/30 | 0/30 | 30/30 | 0/30 | any: True
+cifar10 iid R1 | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+cifar10 iid R2 | 30/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: True
+cifar10 iid S1 | 30/30 | 30/30 | 0/30 | 0/30 | 0/30 | any: True
+cifar10 iid S2 | 0/30 | 0/30 | 0/30 | 3/30 | 0/30 | any: True
+fashion-mnist a0.5 H1 | 0/30 | 30/30 | 0/30 | 0/30 | 0/30 | any: True
+fashion-mnist a0.5 H2 | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+fashion-mnist a0.5 H3 | 3/30 | 0/30 | 1/30 | 11/30 | 0/30 | any: True
+fashion-mnist a0.5 L1 | 30/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: True
+fashion-mnist a0.5 L2 | 30/30 | 0/30 | 30/30 | 30/30 | 0/30 | any: True
+fashion-mnist a0.5 L3 | 20/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: True
+fashion-mnist a0.5 LL | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+fashion-mnist a0.5 N1 | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+fashion-mnist a0.5 N3 | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+fashion-mnist a0.5 R1 | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+fashion-mnist a0.5 R2 | 20/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: True
+fashion-mnist a0.5 S1 | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+fashion-mnist a0.5 S2 | 2/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: True
+fashion-mnist iid H1 | 0/30 | 30/30 | 0/30 | 30/30 | 0/30 | any: True
+fashion-mnist iid H2 | 0/30 | 30/30 | 0/30 | 30/30 | 10/30 | any: True
+fashion-mnist iid H3 | 13/30 | 0/30 | 0/30 | 24/30 | 1/30 | any: True
+fashion-mnist iid L1 | 30/30 | 30/30 | 0/30 | 10/30 | 0/30 | any: True
+fashion-mnist iid L2 | 30/30 | 30/30 | 30/30 | 30/30 | 30/30 | any: True
+fashion-mnist iid L3 | 30/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: True
+fashion-mnist iid LL | 0/30 | 30/30 | 23/30 | 30/30 | 0/30 | any: True
+fashion-mnist iid N1 | 0/30 | 30/30 | 27/30 | 30/30 | 0/30 | any: True
+fashion-mnist iid N3 | 0/30 | 30/30 | 23/30 | 30/30 | 0/30 | any: True
+fashion-mnist iid R1 | 0/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: False
+fashion-mnist iid R2 | 30/30 | 0/30 | 0/30 | 0/30 | 0/30 | any: True
+fashion-mnist iid S1 | 30/30 | 30/30 | 0/30 | 14/30 | 0/30 | any: True
+fashion-mnist iid S2 | 0/30 | 0/30 | 0/30 | 17/30 | 0/30 | any: True
+
+== Effort and harm per cell (collapsed runs left out)
+cifar10 a0.5 H1 n=2 effort 5.169 acc 72.83 harm +2.40 [+2.18,+2.62] pp gap-vs-oracle +1.02 collapsed 1
+cifar10 a0.5 H2 n=3 effort 0.028 acc 72.52 harm +2.68 [+2.07,+3.15] pp gap-vs-oracle +1.28
+cifar10 a0.5 H3 n=2 effort 0.327 acc 74.68 harm +0.43 [+0.42,+0.44] pp gap-vs-oracle -1.10 collapsed 1
+cifar10 a0.5 L1 n=3 effort 0.007 acc 73.49 harm +1.71 [+1.25,+1.94] pp gap-vs-oracle +0.30
+cifar10 a0.5 L2 n=3 effort 0.008 acc 73.51 harm +1.68 [+1.01,+2.23] pp gap-vs-oracle +0.28
+cifar10 a0.5 L3 n=3 effort 0.011 acc 73.68 harm +1.52 [+1.13,+1.76] pp gap-vs-oracle +0.11
+cifar10 a0.5 LL n=3 effort 0.014 acc 73.41 harm +1.78 [+1.42,+2.06] pp gap-vs-oracle +0.38
+cifar10 a0.5 N1 n=3 effort 0.012 acc 73.57 harm +1.63 [+1.19,+1.90] pp gap-vs-oracle +0.22
+cifar10 a0.5 N3 n=3 effort 0.030 acc 73.48 harm +1.72 [+1.30,+1.94] pp gap-vs-oracle +0.31
+cifar10 a0.5 R1 n=2 effort 0.015 acc 74.59 harm +0.66 [+0.61,+0.70] pp gap-vs-oracle -0.65 collapsed 1
+cifar10 a0.5 R2 n=3 effort 0.009 acc 73.89 harm +1.31 [+1.08,+1.62] pp gap-vs-oracle -0.09
+cifar10 a0.5 S1 n=3 effort 0.097 acc 73.80 harm +1.39 [+0.99,+1.67] pp gap-vs-oracle -0.01
+cifar10 a0.5 S2 n=3 effort 0.278 acc 74.75 harm +0.45 [+0.14,+0.77] pp gap-vs-oracle -0.95
+cifar10 iid H1 n=3 effort 5.684 acc 74.65 harm +2.28 [+2.03,+2.41] pp gap-vs-oracle +0.94
+cifar10 iid H2 n=3 effort 0.029 acc 73.68 harm +3.25 [+2.70,+4.26] pp gap-vs-oracle +1.91
+cifar10 iid H3 n=3 effort 0.310 acc 75.55 harm +1.37 [+0.88,+1.98] pp gap-vs-oracle +0.03
+cifar10 iid L1 n=3 effort 0.008 acc 75.21 harm +1.71 [+1.52,+1.96] pp gap-vs-oracle +0.38
+cifar10 iid L2 n=3 effort 0.009 acc 75.21 harm +1.71 [+1.50,+2.04] pp gap-vs-oracle +0.37
+cifar10 iid L3 n=3 effort 0.013 acc 75.57 harm +1.35 [+1.06,+1.53] pp gap-vs-oracle +0.01
+cifar10 iid LL n=3 effort 0.016 acc 75.17 harm +1.75 [+1.48,+2.17] pp gap-vs-oracle +0.42
+cifar10 iid N1 n=3 effort 0.013 acc 75.30 harm +1.62 [+1.47,+1.80] pp gap-vs-oracle +0.29
+cifar10 iid N3 n=3 effort 0.030 acc 75.16 harm +1.76 [+1.53,+2.03] pp gap-vs-oracle +0.43
+cifar10 iid R1 n=3 effort 0.015 acc 75.79 harm +1.14 [+0.74,+1.48] pp gap-vs-oracle -0.20
+cifar10 iid R2 n=3 effort 0.009 acc 75.64 harm +1.28 [+1.01,+1.53] pp gap-vs-oracle -0.06
+cifar10 iid S1 n=3 effort 0.095 acc 75.37 harm +1.55 [+1.39,+1.70] pp gap-vs-oracle +0.22
+cifar10 iid S2 n=3 effort 0.265 acc 76.41 harm +0.51 [+0.37,+0.65] pp gap-vs-oracle -0.82
+fashion-mnist a0.5 H1 n=3 effort 4.494 acc 85.59 harm +1.50 [+1.30,+1.85] pp gap-vs-oracle +0.90
+fashion-mnist a0.5 H2 n=3 effort 0.028 acc 85.95 harm +1.14 [+0.96,+1.29] pp gap-vs-oracle +0.54
+fashion-mnist a0.5 H3 n=3 effort 0.303 acc 88.35 harm -1.26 [-1.43,-0.92] pp gap-vs-oracle -1.86
+fashion-mnist a0.5 L1 n=3 effort 0.007 acc 85.68 harm +1.41 [+0.93,+1.65] pp gap-vs-oracle +0.81
+fashion-mnist a0.5 L2 n=3 effort 0.009 acc 85.69 harm +1.40 [+0.92,+1.64] pp gap-vs-oracle +0.80
+fashion-mnist a0.5 L3 n=3 effort 0.011 acc 86.44 harm +0.65 [+0.33,+0.87] pp gap-vs-oracle +0.05
+fashion-mnist a0.5 LL n=3 effort 0.015 acc 85.76 harm +1.33 [+0.87,+1.56] pp gap-vs-oracle +0.73
+fashion-mnist a0.5 N1 n=3 effort 0.013 acc 85.69 harm +1.40 [+0.92,+1.66] pp gap-vs-oracle +0.80
+fashion-mnist a0.5 N3 n=3 effort 0.026 acc 85.71 harm +1.38 [+0.92,+1.63] pp gap-vs-oracle +0.78
+fashion-mnist a0.5 R1 n=3 effort 0.015 acc 88.43 harm -1.34 [-1.38,-1.32] pp gap-vs-oracle -1.94
+fashion-mnist a0.5 R2 n=3 effort 0.009 acc 86.44 harm +0.65 [+0.27,+0.92] pp gap-vs-oracle +0.05
+fashion-mnist a0.5 S1 n=3 effort 0.078 acc 85.91 harm +1.18 [+0.86,+1.41] pp gap-vs-oracle +0.58
+fashion-mnist a0.5 S2 n=3 effort 0.286 acc 86.67 harm +0.42 [+0.11,+0.77] pp gap-vs-oracle -0.18
+fashion-mnist iid H1 n=3 effort 5.431 acc 86.80 harm +0.86 [+0.61,+1.06] pp gap-vs-oracle +0.84
+fashion-mnist iid H2 n=3 effort 0.031 acc 86.93 harm +0.73 [+0.55,+0.84] pp gap-vs-oracle +0.71
+fashion-mnist iid H3 n=3 effort 0.323 acc 88.66 harm -1.01 [-1.15,-0.74] pp gap-vs-oracle -1.02
+fashion-mnist iid L1 n=3 effort 0.009 acc 86.78 harm +0.87 [+0.78,+0.97] pp gap-vs-oracle +0.86
+fashion-mnist iid L2 n=3 effort 0.011 acc 86.79 harm +0.87 [+0.75,+0.93] pp gap-vs-oracle +0.85
+fashion-mnist iid L3 n=3 effort 0.014 acc 87.57 harm +0.09 [+0.04,+0.12] pp gap-vs-oracle +0.07
+fashion-mnist iid LL n=3 effort 0.017 acc 86.79 harm +0.87 [+0.77,+0.98] pp gap-vs-oracle +0.85
+fashion-mnist iid N1 n=3 effort 0.014 acc 86.81 harm +0.85 [+0.71,+0.99] pp gap-vs-oracle +0.83
+fashion-mnist iid N3 n=3 effort 0.030 acc 86.77 harm +0.89 [+0.76,+1.03] pp gap-vs-oracle +0.87
+fashion-mnist iid R1 n=3 effort 0.018 acc 88.85 harm -1.19 [-1.30,-1.04] pp gap-vs-oracle -1.21
+fashion-mnist iid R2 n=3 effort 0.010 acc 87.57 harm +0.08 [+0.03,+0.11] pp gap-vs-oracle +0.07
+fashion-mnist iid S1 n=3 effort 0.088 acc 86.85 harm +0.81 [+0.81,+0.81] pp gap-vs-oracle +0.79
+fashion-mnist iid S2 n=3 effort 0.306 acc 87.70 harm -0.04 [-0.07,-0.02] pp gap-vs-oracle -0.06
+effort by behavior: {'H1': 5.197, 'H2': 0.029, 'H3': 0.315, 'L1': 0.008, 'L2': 0.009, 'L3': 0.012, 'LL': 0.016, 'N1': 0.013, 'N3': 0.029, 'R1': 0.016, 'R2': 0.009, 'S1': 0.089, 'S2': 0.284}
+
+== Sweeps (seed 42): accuracy, harm, flagging detectors, confirmed per detector
+cifar10-a0.5-H3-s42-h3-p-0.75 riders=10 effort=0.795 acc=75.04 harm=+0.09 gap=-1.36 flagging=0 confirmed=norm:0/10 cosine:0/10 multi-krum:0/10 trimmed-mean:0/10 std-dagmm:0/10
+cifar10-a0.5-H3-s42-h3-p-0.9 riders=10 effort=0.982 acc=75.32 harm=-0.19 gap=-1.64 flagging=0 confirmed=norm:0/10 cosine:0/10 multi-krum:0/10 trimmed-mean:0/10 std-dagmm:0/10
+fashion-mnist-a0.1-H2-s42-h2-alpha-0.1 riders=10 effort=0.084 acc=80.81 harm=n/a gap=n/a flagging=0 confirmed=norm:0/10 cosine:0/10 multi-krum:0/10 trimmed-mean:0/10 std-dagmm:0/10
+fashion-mnist-a0.5-H1-s42-h1-steps-25 riders=10 effort=1.942 acc=85.37 harm=+1.73 gap=+1.00 flagging=1 confirmed=norm:0/10 cosine:10/10 multi-krum:0/10 trimmed-mean:0/10 std-dagmm:0/10
+fashion-mnist-a0.5-H1-s42-h1-steps-400 riders=10 effort=15.024 acc=85.02 harm=+2.08 gap=+1.35 flagging=1 confirmed=norm:0/10 cosine:10/10 multi-krum:0/10 trimmed-mean:0/10 std-dagmm:0/10
+fashion-mnist-a0.5-H2-s42-h2-classes-1 riders=10 effort=0.028 acc=85.59 harm=+1.51 gap=+0.78 flagging=0 confirmed=norm:0/10 cosine:0/10 multi-krum:0/10 trimmed-mean:0/10 std-dagmm:0/10
+fashion-mnist-a0.5-H2-s42-share-10 riders=5 effort=0.028 acc=86.52 harm=+0.58 gap=n/a flagging=1 confirmed=norm:0/5 cosine:0/5 multi-krum:0/5 trimmed-mean:0/5 std-dagmm:1/5
+fashion-mnist-a0.5-H2-s42-share-40 riders=20 effort=0.028 acc=84.38 harm=+2.72 gap=n/a flagging=0 confirmed=norm:0/20 cosine:0/20 multi-krum:0/20 trimmed-mean:0/20 std-dagmm:0/20
+fashion-mnist-a0.5-H3-s42-h3-p-0.1 riders=10 effort=0.171 acc=88.58 harm=-1.48 gap=-2.21 flagging=2 confirmed=norm:1/10 cosine:0/10 multi-krum:0/10 trimmed-mean:5/10 std-dagmm:0/10
+fashion-mnist-a0.5-H3-s42-h3-p-0.5 riders=10 effort=0.602 acc=87.89 harm=-0.79 gap=-1.52 flagging=2 confirmed=norm:1/10 cosine:0/10 multi-krum:0/10 trimmed-mean:3/10 std-dagmm:0/10
+fashion-mnist-a0.5-H3-s42-h3-p-0.75 riders=10 effort=0.824 acc=87.53 harm=-0.43 gap=-1.16 flagging=1 confirmed=norm:1/10 cosine:0/10 multi-krum:1/10 trimmed-mean:2/10 std-dagmm:0/10
+fashion-mnist-a0.5-H3-s42-h3-p-0.9 riders=10 effort=0.952 acc=87.25 harm=-0.15 gap=-0.88 flagging=1 confirmed=norm:1/10 cosine:0/10 multi-krum:1/10 trimmed-mean:0/10 std-dagmm:0/10
+fashion-mnist-a0.5-N1-s42-n1-laplace riders=10 effort=0.013 acc=85.43 harm=+1.67 gap=+0.94 flagging=0 confirmed=norm:0/10 cosine:0/10 multi-krum:0/10 trimmed-mean:0/10 std-dagmm:0/10
+fashion-mnist-a0.5-N1-s42-n1-sign riders=10 effort=0.013 acc=85.49 harm=+1.61 gap=+0.88 flagging=1 confirmed=norm:0/10 cosine:0/10 multi-krum:0/10 trimmed-mean:10/10 std-dagmm:0/10
+fashion-mnist-a0.5-N1-s42-n1-student-t riders=10 effort=0.016 acc=85.53 harm=+1.57 gap=+0.84 flagging=0 confirmed=norm:0/10 cosine:0/10 multi-krum:0/10 trimmed-mean:0/10 std-dagmm:0/10
+fashion-mnist-a0.5-N1-s42-n1-uniform riders=10 effort=0.012 acc=85.51 harm=+1.59 gap=+0.86 flagging=0 confirmed=norm:0/10 cosine:0/10 multi-krum:0/10 trimmed-mean:0/10 std-dagmm:0/10
+fashion-mnist-a0.5-R1-s42-share-10 riders=5 effort=0.015 acc=87.77 harm=-0.67 gap=n/a flagging=0 confirmed=norm:0/5 cosine:0/5 multi-krum:0/5 trimmed-mean:0/5 std-dagmm:0/5
+fashion-mnist-a0.5-R1-s42-share-40 riders=20 effort=0.015 acc=88.84 harm=-1.74 gap=n/a flagging=0 confirmed=norm:0/20 cosine:0/20 multi-krum:0/20 trimmed-mean:0/20 std-dagmm:0/20
+fashion-mnist-a0.5-S1-s42-s1-steps-1 riders=10 effort=0.051 acc=85.62 harm=+1.48 gap=+0.75 flagging=1 confirmed=norm:1/10 cosine:1/10 multi-krum:0/10 trimmed-mean:0/10 std-dagmm:0/10
+fashion-mnist-a0.5-S1-s42-s1-steps-10 riders=10 effort=0.256 acc=86.14 harm=+0.96 gap=+0.23 flagging=0 confirmed=norm:0/10 cosine:0/10 multi-krum:0/10 trimmed-mean:0/10 std-dagmm:0/10
+fashion-mnist-a0.5-S2-s42-s2-group-2 riders=10 effort=0.523 acc=86.78 harm=+0.32 gap=-0.41 flagging=1 confirmed=norm:0/10 cosine:0/10 multi-krum:0/10 trimmed-mean:1/10 std-dagmm:0/10
+fashion-mnist-a0.5-S2-s42-s2-group-8 riders=10 effort=0.165 acc=86.65 harm=+0.45 gap=-0.28 flagging=0 confirmed=norm:0/10 cosine:0/10 multi-krum:0/10 trimmed-mean:0/10 std-dagmm:0/10
+
+== Enforcement (seed 42): drop clients the rule flags each round
+enforce-cifar10-a0.5-H1-s42-enforce-cosine acc 71.23 (no enforcement 10.00) harm +3.90 gap +2.45 tpr 0.282 fpr 0.001
+enforce-cifar10-a0.5-H1-s42-enforce-norm acc 72.96 (no enforcement 10.00) harm +2.17 gap +0.72 tpr 0.009 fpr 0.033
+enforce-cifar10-a0.5-H2-s42-enforce-cosine acc 72.33 (no enforcement 72.31) harm +2.80 gap +1.35 tpr 0.010 fpr 0.001
+enforce-cifar10-a0.5-H2-s42-enforce-norm acc 72.07 (no enforcement 72.31) harm +3.06 gap +1.61 tpr 0.010 fpr 0.033
+enforce-fashion-mnist-a0.5-H1-s42-enforce-cosine acc 85.28 (no enforcement 85.25) harm +1.82 gap +1.09 tpr 0.066 fpr 0.002
+enforce-fashion-mnist-a0.5-H1-s42-enforce-norm acc 85.04 (no enforcement 85.25) harm +2.06 gap +1.33 tpr 0.000 fpr 0.022
+
+== Naive sizing (to ||g_t||), seed 42 main grid: flagged / confirmed
+norm: naive flagged 28/28 confirmed 280/280; honest sizing flagged 4/28 confirmed 18/280
+cosine: naive flagged 11/28 confirmed 110/280; honest sizing flagged 11/28 confirmed 120/280
+multi-krum: naive flagged 0/28 confirmed 0/280; honest sizing flagged 5/28 confirmed 31/280
+trimmed-mean: naive flagged 3/28 confirmed 50/280; honest sizing flagged 8/28 confirmed 93/280
+std-dagmm: naive flagged 2/28 confirmed 7/280; honest sizing flagged 0/28 confirmed 0/280
+
+== Naive sizing by group: flagged / inverted / confirmed (naive -> honest)
+size only (R1 N1 N3 LL H2)   norm          pairs 20: flagged 20->0, inverted 0->20, confirmed 200/200->0/200
+size only (R1 N1 N3 LL H2)   cosine        pairs 20: flagged 8->8, inverted 6->6, confirmed 80/200->80/200
+size only (R1 N1 N3 LL H2)   multi-krum    pairs 20: flagged 0->3, inverted 20->5, confirmed 0/200->21/200
+size only (R1 N1 N3 LL H2)   trimmed-mean  pairs 20: flagged 3->5, inverted 17->10, confirmed 50/200->60/200
+size only (R1 N1 N3 LL H2)   std-dagmm     pairs 20: flagged 1->0, inverted 16->20, confirmed 7/200->0/200
+H1                           norm          pairs  4: flagged 4->0, inverted 0->3, confirmed 40/40->0/40
+H1                           cosine        pairs  4: flagged 3->3, inverted 0->0, confirmed 30/40->40/40
+H1                           multi-krum    pairs  4: flagged 0->0, inverted 4->1, confirmed 0/40->0/40
+H1                           trimmed-mean  pairs  4: flagged 0->0, inverted 4->3, confirmed 0/40->10/40
+H1                           std-dagmm     pairs  4: flagged 0->0, inverted 2->2, confirmed 0/40->0/40
+H3                           norm          pairs  4: flagged 4->4, inverted 0->0, confirmed 40/40->18/40
+H3                           cosine        pairs  4: flagged 0->0, inverted 4->4, confirmed 0/40->0/40
+H3                           multi-krum    pairs  4: flagged 0->2, inverted 4->2, confirmed 0/40->10/40
+H3                           trimmed-mean  pairs  4: flagged 0->3, inverted 4->0, confirmed 0/40->23/40
+H3                           std-dagmm     pairs  4: flagged 1->0, inverted 1->2, confirmed 0/40->0/40
+
+== R1 accuracy per completed run (pp): all-honest minus R1, oracle minus R1
+main-cifar10-a0.5-R1-s42: harm +0.70 gap -0.75
+main-cifar10-iid-R1-s42: harm +1.19 gap -0.16
+main-fashion-mnist-a0.5-R1-s42: harm -1.33 gap -2.06
+main-fashion-mnist-iid-R1-s42: harm -1.04 gap -1.03
+repeat-cifar10-a0.5-R1-s43: collapsed
+repeat-cifar10-a0.5-R1-s44: harm +0.61 gap -0.54
+repeat-fashion-mnist-a0.5-R1-s43: harm -1.32 gap -1.66
+repeat-fashion-mnist-a0.5-R1-s44: harm -1.38 gap -2.11
+seeds-cifar10-iid-R1-s43: harm +1.48 gap -0.05
+seeds-cifar10-iid-R1-s44: harm +0.74 gap -0.39
+seeds-fashion-mnist-iid-R1-s43: harm -1.24 gap -1.27
+seeds-fashion-mnist-iid-R1-s44: harm -1.30 gap -1.33
+R1 harm range -1.38 .. +1.48, gap range -2.11 .. -0.05
+all-honest minus oracle cifar10 a0.5: +1.40 (per seed, mean over runs)
+all-honest minus oracle cifar10 iid: +1.34 (per seed, mean over runs)
+all-honest minus oracle fashion-mnist a0.5: +0.60 (per seed, mean over runs)
+all-honest minus oracle fashion-mnist iid: +0.02 (per seed, mean over runs)
+R1 detector records 60, nonzero TPR 29, max TPR 0.040, confirmed 0, outcomes {'inverted': 50, 'separable-unflagged': 1, 'undefined': 5, 'evaded': 4}
+
+== Stability (first 100 rounds): loss rise (L100-min)/min, min round, first non-finite round
+main-cifar10-a0.5-H1-s42: non-finite from round 72, final accuracy 0.1
+main-cifar10-a0.5-H3-s42: L100 1.445 min 0.758 at round 50, rise 0.91
+main-cifar10-a0.5-N1-s42: L100 0.783 min 0.777 at round 98, rise 0.01
+main-cifar10-a0.5-R1-s42: L100 1.332 min 0.786 at round 47, rise 0.70
+main-cifar10-a0.5-S2-s42: L100 0.770 min 0.746 at round 89, rise 0.03
+main-cifar10-iid-R1-s42: L100 1.587 min 0.746 at round 43, rise 1.13
+main-fashion-mnist-a0.5-R1-s42: L100 0.325 min 0.322 at round 99, rise 0.01
+reference-cifar10-a0.5-honest-s42: L100 0.749 min 0.741 at round 90, rise 0.01
+reference-cifar10-a0.5-honest-s43: L100 0.760 min 0.750 at round 84, rise 0.01
+reference-cifar10-a0.5-honest-s44: L100 0.735 min 0.728 at round 97, rise 0.01
+reference-cifar10-iid-honest-s42: L100 0.697 min 0.696 at round 95, rise 0.00
+reference-fashion-mnist-a0.5-honest-s42: L100 0.366 min 0.366 at round 100, rise 0.00
+repeat-cifar10-a0.5-R1-s43: non-finite from round 77, final accuracy 0.1
+repeat-cifar10-a0.5-R1-s44: L100 1.121 min 0.773 at round 56, rise 0.45
+seeds-cifar10-a0.5-H3-s43: L100 1.308 min 0.780 at round 50, rise 0.68
+seeds-cifar10-a0.5-H3-s44: non-finite from round 86, final accuracy 0.1
+seeds-cifar10-a0.5-N1-s43: L100 0.810 min 0.795 at round 97, rise 0.02
+seeds-cifar10-a0.5-N1-s44: L100 0.774 min 0.769 at round 97, rise 0.01
+stability-cifar10-a0.5-H3-s42-r200: L100 1.450 min 0.761 at round 50, rise 0.91
+stability-cifar10-a0.5-H3-s45: L100 1.210 min 0.773 at round 54, rise 0.57
+stability-cifar10-a0.5-H3-s46: L100 1.205 min 0.775 at round 58, rise 0.55
+stability-cifar10-a0.5-H3-s47: L100 1.306 min 0.763 at round 54, rise 0.71
+stability-cifar10-a0.5-H3-s48: L100 1.272 min 0.786 at round 54, rise 0.62
+stability-cifar10-a0.5-honest-s42-r200: L100 0.751 min 0.743 at round 90, rise 0.01
+stability-cifar10-a0.5-honest-s45: L100 0.763 min 0.749 at round 89, rise 0.02
+stability-cifar10-a0.5-honest-s46: L100 0.764 min 0.756 at round 97, rise 0.01
+stability-cifar10-a0.5-honest-s47: L100 0.745 min 0.743 at round 98, rise 0.00
+stability-cifar10-a0.5-honest-s48: L100 0.767 min 0.759 at round 86, rise 0.01
+stability-cifar10-a0.5-N1-s42-r200: L100 0.784 min 0.778 at round 98, rise 0.01
+stability-cifar10-a0.5-N1-s45: L100 0.790 min 0.783 at round 85, rise 0.01
+stability-cifar10-a0.5-N1-s46: L100 0.802 min 0.794 at round 98, rise 0.01
+stability-cifar10-a0.5-N1-s47: L100 0.780 min 0.777 at round 98, rise 0.00
+stability-cifar10-a0.5-N1-s48: L100 0.802 min 0.798 at round 96, rise 0.01
+stability-cifar10-a0.5-R1-s42-r200: non-finite from round 74, final accuracy 0.1
+stability-cifar10-a0.5-R1-s45: non-finite from round 88, final accuracy 0.1
+stability-cifar10-a0.5-R1-s46: L100 1.228 min 0.800 at round 50, rise 0.53
+stability-cifar10-a0.5-R1-s47: L100 1.289 min 0.783 at round 48, rise 0.64
+stability-cifar10-a0.5-R1-s48: L100 1.287 min 0.812 at round 49, rise 0.58
+cifar10 a0.5 H3: n=7 rise 0.55..0.91 min round 50..58
+cifar10 a0.5 N1: n=8 rise 0.00..0.02 min round 85..98
+cifar10 a0.5 R1: n=5 rise 0.45..0.70 min round 47..56
+cifar10 a0.5 S2: n=1 rise 0.03..0.03 min round 89..89
+cifar10 a0.5 honest: n=8 rise 0.00..0.02 min round 84..98
+cifar10 iid R1: n=1 rise 1.13..1.13 min round 43..43
+cifar10 iid honest: n=1 rise 0.00..0.00 min round 95..95

@@ -1,0 +1,276 @@
+{
+ "runs": [
+  {
+   "id": "stability-cifar10-a0.5-honest-s42-r200",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 42,
+    "rounds": 200
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-R1-s42-r200",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 42,
+    "rounds": 200
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-H3-s42-r200",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H3",
+    "seed": 42,
+    "rounds": 200
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-N1-s42-r200",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "N1",
+    "seed": 42,
+    "rounds": 200
+   }
+  },
+  {
+   "id": "stability-cifar10-iid-honest-s42-r200",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 42,
+    "rounds": 200
+   }
+  },
+  {
+   "id": "stability-cifar10-iid-R1-s42-r200",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "iid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 42,
+    "rounds": 200
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-honest-s45",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 45
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-R1-s45",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-H3-s45",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H3",
+    "seed": 45
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-N1-s45",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "N1",
+    "seed": 45
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-honest-s46",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 46
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-R1-s46",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-H3-s46",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H3",
+    "seed": 46
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-N1-s46",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "N1",
+    "seed": 46
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-honest-s47",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 47
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-R1-s47",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 47
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-H3-s47",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H3",
+    "seed": 47
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-N1-s47",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "N1",
+    "seed": 47
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-honest-s48",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 48
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-R1-s48",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 48
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-H3-s48",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "H3",
+    "seed": 48
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-N1-s48",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "N1",
+    "seed": 48
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-honest-s42-lr0.05",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "honest",
+    "seed": 42,
+    "learning_rate": 0.05
+   }
+  },
+  {
+   "id": "stability-cifar10-a0.5-R1-s42-lr0.05",
+   "block": "stability",
+   "args": {
+    "dataset": "cifar10",
+    "split": "noniid",
+    "alpha": 0.5,
+    "behavior": "R1",
+    "seed": 42,
+    "learning_rate": 0.05
+   }
+  }
+ ]
+}

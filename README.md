@@ -1,31 +1,127 @@
-# Federated Update Evaluation
+# The Illusion of Contribution
 
-A command-line tool for analyzing detector outcomes, accuracy, and training stability in federated learning experiments. It takes existing experiment summaries and produces a JSON report. The analysis accompanies research on how plausible-looking updates affect free-rider detection and training stability.
+Code and results for *The Illusion of Contribution: How Free Riders Deceive Federated Learning Defenses* (under review).
 
-## Quick start
+A free rider in federated learning sends an update that looks like a contribution without training on its data. This repository implements 13 free-riding strategies and 5 published defenses, runs them on Fashion-MNIST and CIFAR-10 under IID and non-IID splits, and records, round by round, which free riders each defense catches and which it misses.
 
-Requires Node.js 22 or newer. Run these commands from the repository folder.
+## Setup
 
-```sh
-node evaluate.mjs --demo
-node evaluate.mjs --detectors detector_matrix.csv --runs effort_accuracy.csv --curve rounds.csv
+Python 3.10 or newer. A CUDA GPU is recommended for the full experiments.
+
+```bash
+pip install -r requirements.txt
+python -m pytest tests        # unit and CPU smoke tests
 ```
 
-The demo uses synthetic records. `--curve` is optional and can be repeated to compare multiple test-loss traces. Redirect standard output to save the JSON report.
+Each dataset is loaded onto the device once, and clients are simulated one after another in a single process.
 
-## Input columns
+## One run
 
-| File | Columns read |
-| --- | --- |
-| Detector summary | `run_id`, `block`, `dataset`, `split`, `behavior`, `enforce`, `detector`, `outcome`, `confirmed`, `riders` |
-| Run summary | `run_id`, `accuracy`, `all_honest_accuracy`, `oracle_accuracy` |
-| Loss trace | `round`, `loss` |
+```bash
+python -m fl_lazy.run --dataset fashion-mnist --behavior H1 --output results/try-h1
+```
 
-Accuracy values are proportions between 0 and 1. Blank reference accuracies are skipped. The `behavior` column is the configuration label used to group runs. Detector `outcome` values are `flagged`, `separable-unflagged`, `inverted`, `evaded`, or `undefined`.
+- `--behavior`: what the designated free riders do. Use `honest` for the all-honest reference, or one of `L1 L2 L3 R1 R2 N1 N3 LL H1 H2 H3 S1 S2`.
+- `--oracle`: drop the designated clients entirely (use with `--behavior honest`).
+- `--split iid|noniid`, `--alpha`: data split (default Dirichlet α = 0.5).
+- `--detectors`: by default all of `std-dagmm,norm,cosine,multi-krum,trimmed-mean` score every round without changing aggregation. Use `none` for timing checks.
+- `--enforce <detector>`: exclude that detector's flagged clients from aggregation.
+- `--device cpu`: run without a GPU.
+- Defaults: 50 clients, 10 free riders, 100 rounds, 1 local epoch, batch size 32, SGD learning rate 0.1, seed 42.
+- Behavior parameters such as `--h1-steps`, `--h3-p`, `--s1-steps`, `--s2-group` and `--n1-distribution` are listed in `python -m fl_lazy.run --help`.
 
-## Analysis
+If the output folder holds a completed run with matching arguments, the run is skipped. An unfinished run is kept as `*.incomplete-<time>` before the run starts over.
 
-- Group main, repeat, and seed runs by dataset, split, configuration, and detector. Use the most frequent defined seed outcome, with ties reported as `mixed`.
-- Show retrospective confirmation totals separately from per-round outcomes. Confirmation counts describe the run labels and cutoff used during evaluation.
-- Report accuracy gaps to matched all-honest and oracle references in percentage points. Runs with final accuracy below 15% are reported as collapsed and excluded from accuracy means and per-round outcome votes. Available confirmation counts from those runs are retained.
-- Summarize the test-loss minimum and the relative increase at round 100. Report a recorded nonfinite loss separately from a missing round-100 endpoint.
+Quick check without downloading data:
+
+```bash
+python -m fl_lazy.run --dataset cifar10 --behavior S2 --smoke --clients 8 --free-riders 4 --assumed-free-riders 2 --rounds 2 --device cpu --output results/smoke
+```
+
+### Output files
+
+| File | Contents |
+|---|---|
+| `config.json` | Resolved arguments, behavior and detector settings, designated clients, code revision, software and device |
+| `partitions.json` | Each client's indices, sample count and label histogram |
+| `clients.csv` | Per client and round: assigned and actual behavior, steps and timing |
+| `scores.csv` | Per client, round and detector: score, threshold, flag, and whether the client free-rode that round |
+| `detectors.csv` | Per round and detector: scoring time, confusion counts and AUROC |
+| `rounds.csv` | Accuracy, loss, retained clients and server time |
+| `summary.json` | Final accuracy, run time, per-detector TPR, FPR, mean AUROC, evasion and first flag |
+| `model.pt` | Final global model |
+
+`--dump-updates` also saves each round's update matrix under `updates/`.
+
+## Full experiment grid
+
+```bash
+python -m fl_lazy.manifest                                  # writes configs/manifest.json
+python -m fl_lazy.batch --blocks pilot                      # pilot runs first
+python -m fl_lazy.batch --blocks reference,main,repeat,enforce,sweep
+python -m fl_lazy.status                                    # progress, failures, remaining time
+python analysis/summarize.py                                # tables and figure in analysis/out
+```
+
+The batch skips completed runs, so it can be restarted at any time. `--workers N` runs several at once. `--grid-seeds 43,44` adds a block that repeats the references and the main grid at those seeds.
+
+The manifests used for the follow-up experiments are in `configs/` (`seeds_more.json`, `share_defense.json`, `stability.json`, `dagmm_check.json`) and are generated by the scripts in `scripts/`. Run any of them with `python -m fl_lazy.batch --manifest configs/<name>.json`.
+
+## Results in this repository
+
+`analysis/out/` holds the summarized results behind the paper, so the tables and numbers can be checked without rerunning training.
+
+| Folder | Contents |
+|---|---|
+| `analysis/out/` | Main grid: detector outcomes per run (`detector_matrix.csv`), accuracy per run (`effort_accuracy.csv`), per-cell summaries, defense comparisons and test-loss curves |
+| `analysis/out_global/` | Runs with the earlier update-sizing rule, used for the sizing comparison |
+| `analysis/out_s45/` | Additional seeds |
+
+```bash
+python analysis/paper_numbers.py     # numbers quoted in the paper
+python analysis/paper_tables.py      # tables, written to paper/generated/
+python analysis/paper_figures.py     # figures, written to paper/figures/
+```
+
+### Report tool
+
+`evaluate.mjs` (Node.js 22 or newer) reads the summary CSVs and produces a JSON report of detector outcomes, accuracy gaps and training stability.
+
+```bash
+node evaluate.mjs --demo
+node evaluate.mjs --detectors analysis/out/detector_matrix.csv --runs analysis/out/effort_accuracy.csv
+```
+
+Detector `outcome` values are `flagged`, `separable-unflagged`, `inverted`, `evaded` or `undefined`. Runs with final accuracy below 15% are reported as collapsed and left out of the accuracy means.
+
+## Free-riding strategies
+
+| ID | Strategy | Notes |
+|---|---|---|
+| L1 | No change (u = 0) | Lin et al. 2019 |
+| L2 | Constant-scale Gaussian noise | σ = RMS of the first global update, then fixed |
+| L3 | ‖g_t‖/‖g_{t−1}‖ · g_t | Zhu et al. 2021, eq. (9) |
+| R1 | g_t + 10% Gaussian noise | |
+| R2 | g_t + 0.5 (g_t − g_{t−1}) | Damped extrapolation |
+| N1 | Noise with norm ‖g_t‖ | Gaussian, uniform, Laplace, Student-t (ν = 3) or sign |
+| N3 | Gaussian noise with g_t's per-tensor norms | |
+| LL | Gaussian noise on the output layer only, norm ‖g_t‖ | |
+| H1 | Invert θ_t into 64 labeled images, then 5 SGD steps | 100 synthesis steps by default |
+| H2 | Output-layer update of a 3-class client, norm ‖g_t‖ | `--h2-recipe synthetic` uses H1 restricted to those classes |
+| H3 | Honest with p = 0.25, otherwise R1 | |
+| S1 | Honest training for only 2 steps | |
+| S2 | Groups of 4, one rotating member trains, the others copy it with 10% noise | |
+
+g_t is the latest global update. Strategies that use it send u = 0 in round 1. Detection is scored by what each client actually did in a round, so H3's honest rounds and the S2 member who trains count as honest.
+
+## Defenses
+
+| Detector | Score and flag |
+|---|---|
+| `std-dagmm` | STD-DAGMM energy with a persistent fit, median/MAD flag. `--dagmm-fit fresh` refits each round |
+| `norm` | Distance of the update norm from the median, median/MAD flag |
+| `cosine` | Cosine distance to the coordinate-wise median update, median/MAD flag |
+| `multi-krum` | Krum score, flagged if not among the n − f selected |
+| `trimmed-mean` | Share of coordinates trimmed, median/MAD flag |
+
+The median/MAD flag is median + 3.5 × 1.4826 × MAD. Multi-Krum and trimmed mean assume f = 10 free riders (20%) unless `--assumed-free-riders` is given.
